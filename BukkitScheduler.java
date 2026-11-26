@@ -1,0 +1,1 @@
+package org.bukkit.scheduler; import org.bukkit.plugin.java.JavaPlugin; public interface BukkitScheduler { BukkitTask runTaskLater(JavaPlugin p,Runnable r,long d); BukkitTask runTask(JavaPlugin p,Runnable r); }

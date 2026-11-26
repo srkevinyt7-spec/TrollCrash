@@ -1,4 +1,4 @@
-# TrollCrash 3.0.0
+# TrollCrash 3.0.1
 
 Plugin Paper para simular una pantalla de error y desconectar al jugador. No provoca un crash real del cliente ni daña el equipo.
 
@@ -19,4 +19,4 @@ mvn package
 El JAR queda en `target/TrollCrash-3.0.jar`.
 
 ## Publicar una actualización
-Sube el JAR `TrollCrash-3.0.jar` como asset de una GitHub Release en este repositorio y usa una etiqueta semver, por ejemplo `v3.0.0`. El comando `/crash update` busca la última Release publicada.
+Sube el JAR `TrollCrash-3.0.jar` como asset de una GitHub Release en este repositorio y usa una etiqueta semver, por ejemplo `v3.0.1`. El comando `/crash update` busca la última Release publicada.

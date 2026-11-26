@@ -1,0 +1,18 @@
+name: TrollCrash
+version: 3.0.1
+main: com.trollcrash.TrollCrash
+author: srkevinyt7-spec
+api-version: '1.21'
+description: Simulates client error screens and disconnects; includes reconnect sequences and GitHub updater.
+commands:
+  crash:
+    description: Simulate a client error/disconnect or check for updates.
+    usage: /crash <player> [veces <n> tiempo <duration>] | /crash update
+    permission: trollcrash.use
+permissions:
+  trollcrash.use:
+    description: Allows use of /crash.
+    default: op
+  trollcrash.update:
+    description: Allows checking and downloading updates.
+    default: op
