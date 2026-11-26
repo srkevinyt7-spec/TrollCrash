@@ -1,0 +1,1 @@
+package org.bukkit.plugin.java; import java.util.logging.Logger; import org.bukkit.command.PluginCommand; public class JavaPlugin { public void onEnable(){} public PluginCommand getCommand(String n){return null;} public Logger getLogger(){return Logger.getLogger("stub");} }

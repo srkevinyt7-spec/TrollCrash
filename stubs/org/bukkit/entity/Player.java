@@ -1,0 +1,1 @@
+package org.bukkit.entity; import java.util.UUID; import org.bukkit.command.CommandSender; public interface Player extends CommandSender { boolean isOnline(); UUID getUniqueId(); String getName(); void sendTitle(String a,String b,int c,int d,int e); void kickPlayer(String s); }
