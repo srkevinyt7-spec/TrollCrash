@@ -24,7 +24,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 public final class TrollCrash extends JavaPlugin implements CommandExecutor, Listener {
-    private static final String VERSION = "3.0.1";
+    private static final String VERSION = "3.0.2";
     private static final String RELEASE_API = "https://api.github.com/repos/srkevinyt7-spec/TrollCrash/releases/latest";
     private static final String ASSET_NAME = "TrollCrash-3.0.jar";
     private static final Pattern TAG_PATTERN = Pattern.compile("\\\"tag_name\\\"\\s*:\\s*\\\"([^\\\"]+)\\\"");

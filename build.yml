@@ -20,4 +20,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: TrollCrash-3.0
-          path: target/TrollCrash-3.0.jar
+          path: target/TrollCrash-3.0.2.jar
