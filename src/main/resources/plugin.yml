@@ -7,7 +7,7 @@ description: Simulates client error screens and disconnects; includes reconnect 
 commands:
   crash:
     description: Simulate a client error/disconnect or check for updates.
-    usage: /crash <player> [veces <n> tiempo <duration>] | /crash update
+    usage: /crash <player> [veces <n> tiempo <duration>] | /crash stop <player> | /crash update
     permission: trollcrash.use
 permissions:
   trollcrash.use:
